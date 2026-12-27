@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: copier
-  version: "9.19.2"
+  version: "9.19.3"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/copier-${{ version }}.tar.gz
-  sha256: 01bbcf6eacd7c9bf364ca45190fd5e1364ee55854de6ddfe60c92464f4e100d9
+  sha256: f13960f01b31e17b9d0205a930e6808dbdddea1b545a38033da3b8f8a7e68e3d
 
 build:
   number: 0
